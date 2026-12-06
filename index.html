@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TARA — Upcycled Coaster & Custom B2B Merchandise</title>
+  <meta name="description" content="PT. Tatakan Karet Daur Ulang (TARA). Tatakan gelas ramah lingkungan dari limbah karet industri dengan opsi custom logo untuk kafe, restoran, dan event." />
+
+  <!-- Google Fonts: Cormorant Garamond & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#F6F1EB',
+            creamDark: '#EBE2D7',
+            espresso: '#2B1E16',
+            espressoMuted: '#5C493E',
+            terracotta: '#9E472A',
+            terracottaHover: '#823820',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"DM Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #F6F1EB;
+      color: #2B1E16;
+      font-family: 'DM Sans', sans-serif;
+    }
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-terracotta selection:text-cream">
+
+  <!-- Navbar -->
+ <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-cream/95 backdrop-blur-md border-b border-espresso/10">
+    <div class="max-w-5xl mx-auto px-5 py-3.5 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <svg class="h-7 w-7 text-terracotta shrink-0" viewBox="0 0 120 120" fill="currentColor" aria-hidden="true">
+          <!-- Potongan kiri atas -->
+          <polygon points="18,22 24,14 62,42 54,50 48,46 34,74 18,46 24,34" />
+          <!-- Potongan kanan atas -->
+          <polygon points="56,16 86,16 98,38 104,34 108,42 68,64 64,56 70,52" />
+          <!-- Potongan bawah -->
+          <polygon points="54,54 62,54 62,60 94,60 76,88 62,88 62,108 54,108" />
+        </svg>
+        <span class="font-editorial text-2xl md:text-1xl font-semibold tracking-[0.18em] text-espresso leading-none">
+          TARA
+        </span>
+      
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-espressoMuted">
+        <a href="#tentang" class="hover:text-terracotta transition">Tentang</a>
+        <a href="#varian" class="hover:text-terracotta transition">3 Varian</a>
+        <a href="#custom-b2b" class="hover:text-terracotta transition">Custom B2B</a>
+      </nav>
+
+      <a href="#kontak" class="px-4 py-2 rounded-full bg-terracotta text-cream text-xs md:text-sm font-medium hover:bg-terracottaHover transition">
+        Pesan Sample
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="max-w-5xl mx-auto px-5 pt-12 pb-16 md:pt-20 md:pb-24">
+    <div class="grid md:grid-cols-12 gap-10 items-center">
+      <div class="md:col-span-7 space-y-6">
+        <div class="inline-block px-3.5 py-1.5 rounded-full bg-terracotta/10 border border-terracotta/30 text-terracotta text-xs font-semibold tracking-wider uppercase">
+          PT. Tatakan Karet Daur Ulang
+        </div>
+        <h1 class="font-editorial text-4xl sm:text-5xl md:text-6xl font-semibold leading-[1.08] tracking-tight">
+          More Than Just a Coaster.
+        </h1>
+        <p class="text-base md:text-lg text-espressoMuted leading-relaxed max-w-xl">
+          Tatakan gelas ramah lingkungan hasil pengolahan limbah karet industri menjadi produk fungsional bernilai estetis tinggi untuk meja kafe, restoran, dan <em class="italic text-espresso">workspace</em>. <span class="italic text-espresso font-medium">Small steps, less waste.</span>
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#kontak" class="px-6 py-3.5 rounded-full bg-espresso text-cream text-sm font-medium hover:bg-terracotta transition">
+            Konsultasi & Pricelist B2B →
+          </a>
+          <a href="#varian" class="px-6 py-3.5 rounded-full border border-espresso/25 text-espresso text-sm font-medium hover:border-espresso transition">
+            Lihat 3 Varian Produk
+          </a>
+        </div>
+      </div>
+
+      <div class="md:col-span-5">
+        <div class="relative rounded-2xl overflow-hidden bg-creamDark aspect-[4/5] shadow-sm border border-espresso/10">
+          <img
+            src="assets/hero-coaster.jpg"
+            alt="Tatakan Gelas Karet Daur Ulang TARA"
+            class="w-full h-full object-cover"
+            onerror="this.src='https://placehold.co/800x1000/EBE2D7/2B1E16?text=Foto+Produk+TARA'"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang & Masalah - Solusi -->
+  <section id="tentang" class="bg-creamDark/60 border-y border-espresso/10 py-16 md:py-24">
+    <div class="max-w-5xl mx-auto px-5">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">Kenapa Beralih ke TARA?</span>
+        <h2 class="font-editorial text-3xl md:text-4xl font-semibold mt-2">
+          Dari Limbah Karet Industri, Menjadi Detail yang Menaikkan Kelas Meja Kafe.
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-cream border border-espresso/10">
+          <span class="text-xs font-bold text-terracotta tracking-widest">01 / TAHAN LAMA</span>
+          <h3 class="font-editorial text-2xl font-semibold mt-2 mb-2">Anti-Air & Anti-Selip</h3>
+          <p class="text-sm text-espressoMuted leading-relaxed">
+            Tidak lembek atau hancur terkena embun es kopi seperti <em class="italic">coaster</em> kertas. Melindungi meja kayu dan kaca dari bekas lingkaran air.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-cream border border-espresso/10">
+          <span class="text-xs font-bold text-terracotta tracking-widest">02 / EFISIEN</span>
+          <h3 class="font-editorial text-2xl font-semibold mt-2 mb-2">Investasi Sekali Pakai</h3>
+          <p class="text-sm text-espressoMuted leading-relaxed">
+            Cukup dilap atau dibilas air setelah jam operasional. Menekan biaya <em class="italic">restock</em> bulanan sekaligus mengurangi sampah harian kafe.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-cream border border-espresso/10">
+          <span class="text-xs font-bold text-terracotta tracking-widest">03 / BERKELANJUTAN</span>
+          <h3 class="font-editorial text-2xl font-semibold mt-2 mb-2">Upcycled Soft PVC</h3>
+          <p class="text-sm text-espressoMuted leading-relaxed">
+            Diproduksi melalui proses <em class="italic">melt-and-mold</em> yang terukur dari limbah karet industri pilihan sehingga padat, lentur, dan presisi.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 Varian Produk -->
+  <section id="varian" class="max-w-5xl mx-auto px-5 py-16 md:py-24">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">Katalog Produk</span>
+      <h2 class="font-editorial text-3xl md:text-4xl font-semibold mt-2">
+        Tiga Karakter untuk Identitas Meja Kamu
+      </h2>
+      <p class="text-sm md:text-base text-espressoMuted mt-3">
+        Pilih tekstur dan <em class="italic">finishing</em> yang paling menyatu dengan konsep interior bisnis kamu.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Varian 1 -->
+      <div class="group rounded-2xl bg-white/50 border border-espresso/10 overflow-hidden flex flex-col">
+        <div class="aspect-[4/5] bg-creamDark overflow-hidden">
+          <img
+            src="assets/varian-1-kulit-logo.jpg"
+            alt="Varian Kulit Jahit Custom Logo"
+            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            onerror="this.src='https://placehold.co/800x1000/2B1E16/F6F1EB?text=Varian+1:+Kulit+Logo'"
+          />
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-terracotta">Signature Edition</span>
+            <h3 class="font-editorial text-2xl font-semibold mt-1">Stitched Leather + Logo</h3>
+            <p class="text-sm text-espressoMuted mt-2 leading-relaxed">
+              Inti karet daur ulang yang dilapisi kulit sintetis premium dengan jahitan keliling yang rapi serta aplikasi logo <em class="italic">brand</em> di bagian tengah.
+            </p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-espresso/10 text-xs text-espressoMuted">
+            Cocok untuk: <em class="italic">Specialty Coffee, Lounge, VIP Table</em>
+          </div>
+        </div>
+      </div>
+
+      <!-- Varian 2 -->
+      <div class="group rounded-2xl bg-white/50 border border-espresso/10 overflow-hidden flex flex-col">
+        <div class="aspect-[4/5] bg-creamDark overflow-hidden">
+          <img
+            src="assets/varian-2-kulit-polos.jpg"
+            alt="Varian Kulit Jahit Polos"
+            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            onerror="this.src='https://placehold.co/800x1000/2B1E16/F6F1EB?text=Varian+2:+Kulit+Polos'"
+          />
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-terracotta">Classic Minimalist</span>
+            <h3 class="font-editorial text-2xl font-semibold mt-1">Stitched Leather Plain</h3>
+            <p class="text-sm text-espressoMuted mt-2 leading-relaxed">
+              Tampilan bersih tanpa logo dengan tekstur kulit berkelas dan aksen benang jahit kontras. Memberikan kesan hangat dan elegan.
+            </p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-espresso/10 text-xs text-espressoMuted">
+            Cocok untuk: <em class="italic">Restoran, Hotel, Ruang Meeting</em>
+          </div>
+        </div>
+      </div>
+
+      <!-- Varian 3 -->
+      <div class="group rounded-2xl bg-white/50 border border-espresso/10 overflow-hidden flex flex-col">
+        <div class="aspect-[4/5] bg-creamDark overflow-hidden">
+          <img
+            src="assets/varian-3-rubber-matte.jpg"
+            alt="Varian Matte Soft PVC Rubber"
+            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            onerror="this.src='https://placehold.co/800x1000/2B1E16/F6F1EB?text=Varian+3:+Matte+Rubber'"
+          />
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-terracotta">Everyday Workhorse</span>
+            <h3 class="font-editorial text-2xl font-semibold mt-1">Pure Matte Soft PVC</h3>
+            <p class="text-sm text-espressoMuted mt-2 leading-relaxed">
+              100% karet daur ulang tanpa lapisan tambahan. Tahan air sepenuhnya, mudah dicuci setiap hari, dan mendukung cetak timbul (<em class="italic">emboss</em>) logo.
+            </p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-espresso/10 text-xs text-espressoMuted">
+            Cocok untuk: <em class="italic">Coffee Shop, Outdoor Bar, Merchandise</em>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom B2B Section -->
+  <section id="custom-b2b" class="max-w-5xl mx-auto px-5 pb-16 md:pb-24">
+    <div class="rounded-3xl bg-espresso text-cream p-8 md:p-12 grid md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-7 space-y-4">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta bg-cream px-3 py-1 rounded-full">
+          Layanan Custom B2B
+        </span>
+        <h2 class="font-editorial text-3xl md:text-4xl font-semibold pt-2">
+          Bisa Custom Logo & Identitas Brand Kafe Kamu.
+        </h2>
+        <p class="text-sm md:text-base text-cream/80 leading-relaxed">
+          Jadikan setiap sajian minuman sebagai media pengingat merek. Kami melayani pembuatan <em class="italic">custom molding</em> logo timbul pada material karet maupun <em class="italic">deboss/print</em> pada varian kulit untuk kebutuhan operasional kafe dan <em class="italic">souvenir event</em>.
+        </p>
+        <ul class="space-y-2 text-sm text-cream/90 pt-2">
+          <li>✓ Presisi tinggi & detail logo tajam tidak mudah luntur</li>
+          <li>✓ Minimal order fleksibel untuk <em class="italic">coffee shop</em> rintisan maupun jaringan <em class="italic">outlet</em></li>
+          <li>✓ Tersedia pengiriman <em class="italic">sample</em> fisik sebelum produksi massal</li>
+        </ul>
+      </div>
+      <div class="md:col-span-5">
+        <div class="rounded-2xl overflow-hidden aspect-[4/5] bg-espressoMuted/30">
+          <img
+            src="assets/custom-b2b.jpg"
+            alt="Custom Logo Coaster Kafe"
+            class="w-full h-full object-cover"
+            onerror="this.src='https://placehold.co/800x1000/3D2C22/F6F1EB?text=Custom+Logo+Kafe'"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA & Footer -->
+  <footer id="kontak" class="border-t border-espresso/10 bg-creamDark/40 py-16">
+    <div class="max-w-3xl mx-auto px-5 text-center space-y-6">
+      <h2 class="font-editorial text-3xl md:text-4xl font-semibold">
+        Siap Upgrade Perlengkapan Meja Kafe Kamu?
+      </h2>
+      <p class="text-sm md:text-base text-espressoMuted max-w-lg mx-auto">
+        Hubungi tim kami untuk mendapatkan <em class="italic">pricelist</em> B2B terbaru, simulasi desain logo di atas <em class="italic">coaster</em>, atau pemesanan <em class="italic">sample</em> produk.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-3 pt-2">
+        <!-- Ganti 6281234567890 dengan nomor WhatsApp bisnis TARA -->
+        <a href="https://wa.me/6285717399033?text=Halo%20TARA%2C%20saya%20tertarik%20dengan%20pricelist%20B2B%20dan%20custom%20coaster-nya." target="_blank" rel="noopener" class="px-7 py-3.5 rounded-full bg-terracotta text-cream text-sm font-medium hover:bg-terracottaHover transition">
+          Chat WhatsApp B2B
+        </a>
+        <a href="https://instagram.com/tatakin.aja" target="_blank" rel="noopener" class="px-7 py-3.5 rounded-full border border-espresso/25 text-espresso text-sm font-medium hover:border-espresso transition">
+          Instagram @tatakin.aja
+        </a>
+      </div>
+
+      <div class="pt-10 mt-10 border-t border-espresso/10 text-xs text-espressoMuted flex flex-col sm:flex-row items-center justify-between gap-2">
+        <span>© 2026 PT. Tatakan Karet Daur Ulang (TARA). All rights reserved.</span>
+        <span>Don't just put it down, Tatakin Aja.</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
